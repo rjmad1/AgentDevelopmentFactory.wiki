@@ -85,10 +85,17 @@ flowchart TD
    Concrete dialogue walkthrough tracing a fictional partner triage agent through intake, clarification, spec sign-off, Branch A (untested export), Branch B (supervised evaluation scenarios 1–5), and revision lifecycle.
 
 4. **[Development Pipeline Playbook](Development-Pipeline-and-Hermes-Playbook):**  
-   Production engineering guide to token optimization, Tier 0/1/2 architecture, and the Hermes Critic / Verifier / Communicator packet protocols.
+   Production engineering guide to the Tri-Tier architecture, Hermes fleet, ZipAI token protocol, LangSmith evaluation harness, and MkDocs GitHub Pages automation.
 
 5. **[Persona Opportunity Map](Persona-Opportunity-Map):**  
    Analysis of business owners, technical planners, automation practitioners, devs, and agencies. Evaluates Builderpack competitive characteristics and progressive depth disclosure models.
 
 6. **[CLI and API Reference](CLI-and-API-Reference):**  
    Complete command-line interface usage, flags, options, and JavaScript core API exports.
+
+---
+
+## 🌐 External Portals
+
+* **[Evergreen MkDocs Site](https://rjmad1.github.io/AgentDevelopmentFactory/)**: Published via GitHub Pages on every commit.
+* **[GitHub Actions CI/CD](https://github.com/rjmad1/AgentDevelopmentFactory/actions)**: Live matrix test runs, linting, evaluations, and doc deployments.
