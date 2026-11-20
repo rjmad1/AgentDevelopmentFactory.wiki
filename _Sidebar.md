@@ -5,6 +5,9 @@
 ---
 
 #### 🏛️ Architecture & Governance
+* **[Capability Roadmap](Roadmap)**
+* **[Capability Map (Reading List)](Capability-Map-Reading-List)**
+* **[Evals & Guardrails Spec](Evals-and-Guardrails-Spec)**
 * **[Product Contract](Product-Contract)**
 * **[Capability & Acceptance Map](Capability-and-Acceptance-Map)**
 * **[Development Pipeline Playbook](Development-Pipeline-and-Hermes-Playbook)**
