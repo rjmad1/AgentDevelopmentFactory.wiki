@@ -8,6 +8,7 @@
 * **[Product Contract](Product-Contract)**
 * **[Capability & Acceptance Map](Capability-and-Acceptance-Map)**
 * **[Development Pipeline Playbook](Development-Pipeline-and-Hermes-Playbook)**
+* **[Autonomous Engineering Loop](Autonomous-Engineering-Loop)**
 * **[Persona Opportunity Map](Persona-Opportunity-Map)**
 
 ---
