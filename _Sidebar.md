@@ -5,6 +5,7 @@
 ---
 
 #### 🏛️ Architecture & Governance
+* **[Role-Based Architecture & Diagrams](Role-Based-Architecture-and-Diagrams)**
 * **[Capability Roadmap](Roadmap)**
 * **[Capability Map (Reading List)](Capability-Map-Reading-List)**
 * **[Evals & Guardrails Spec](Evals-and-Guardrails-Spec)**
@@ -16,7 +17,8 @@
 
 ---
 
-#### 🔍 Walkthroughs & Scenarios
+#### 🔍 Walkthroughs & User Guides
+* **[End-User Operating Manual](End-User-Manual)**
 * **[Paper Interaction Walkthrough](Paper-Interaction-Walkthrough)**
 
 ---

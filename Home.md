@@ -75,22 +75,28 @@ flowchart TD
 
 ## 📖 Wiki Documentation Index
 
-1. **[Product Contract](Product-Contract):**  
+1. **[Role-Based Architecture & Diagrams](Role-Based-Architecture-and-Diagrams):**  
+   Visual Mermaid diagrams and architectural workflows targeting **Developers**, **AI Engineers**, **End Users**, **Architects**, and **System Administrators / DevSecOps**.
+
+2. **[End-User Operating Manual](End-User-Manual):**  
+   Non-technical step-by-step guide for business stakeholders, operators, and planners covering the Material Design web application, brief intake, S1/S2 complexity triage, risk tiers, and 9 release gates.
+
+3. **[Product Contract](Product-Contract):**  
    The core planning contract reconciled with confirmed v1 supervised evaluation scope. Details capability contracts, multi-dimensional evidence states, and hard disqualification invariants.
 
-2. **[Capability and Acceptance Map](Capability-and-Acceptance-Map):**  
+4. **[Capability and Acceptance Map](Capability-and-Acceptance-Map):**  
    Detailed map of the 6 load-bearing Factory capabilities, required inputs, produced artifacts, user decision points, and observable acceptance criteria.
 
-3. **[Paper Interaction Walkthrough](Paper-Interaction-Walkthrough):**  
+5. **[Paper Interaction Walkthrough](Paper-Interaction-Walkthrough):**  
    Concrete dialogue walkthrough tracing a fictional partner triage agent through intake, clarification, spec sign-off, Branch A (untested export), Branch B (supervised evaluation scenarios 1–5), and revision lifecycle.
 
-4. **[Development Pipeline Playbook](Development-Pipeline-and-Hermes-Playbook):**  
+6. **[Development Pipeline Playbook](Development-Pipeline-and-Hermes-Playbook):**  
    Production engineering guide to the Tri-Tier architecture, Hermes fleet, ZipAI token protocol, LangSmith evaluation harness, and MkDocs GitHub Pages automation.
 
-5. **[Persona Opportunity Map](Persona-Opportunity-Map):**  
+7. **[Persona Opportunity Map](Persona-Opportunity-Map):**  
    Analysis of business owners, technical planners, automation practitioners, devs, and agencies. Evaluates Builderpack competitive characteristics and progressive depth disclosure models.
 
-6. **[CLI and API Reference](CLI-and-API-Reference):**  
+8. **[CLI and API Reference](CLI-and-API-Reference):**  
    Complete command-line interface usage, flags, options, and JavaScript core API exports.
 
 ---
