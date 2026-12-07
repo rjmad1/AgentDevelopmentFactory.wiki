@@ -77,11 +77,16 @@ flowchart TD
 
 ## 📖 Wiki Documentation Index
 
-1. **[Role-Based Architecture & Diagrams](Role-Based-Architecture-and-Diagrams):**  
+> **New to AI agents or non-technical?** Start with the **[Non-Technical User Guide](Non-Technical-User-Guide)** for a plain-English walkthrough with zero coding jargon.
+
+1. **[Non-Technical User Guide](Non-Technical-User-Guide):**  
+   Plain-English guide for business owners, product managers, operations teams, and reviewers covering **🌟 Simple Guide** mode, 1-click pre-flight verification, industry blueprints, and personal sign-off.
+
+2. **[Role-Based Architecture & Diagrams](Role-Based-Architecture-and-Diagrams):**  
    Visual Mermaid diagrams and architectural workflows targeting **Developers**, **AI Engineers**, **End Users**, **Architects**, and **System Administrators / DevSecOps**.
 
-2. **[End-User Operating Manual](End-User-Manual):**  
-   Non-technical step-by-step guide for business stakeholders, operators, and planners covering the Material Design web application, brief intake, S1/S2 complexity triage, risk tiers, and 9 release gates.
+3. **[End-User Operating Manual (Technical)](End-User-Manual):**  
+   Technical step-by-step operating guide for architects and operators covering CLI startup, S1/S2 complexity triage, T0–T3 risk tiers, NeMo/NIST guardrails, and 9 release gates.
 
 3. **[Product Contract](Product-Contract):**  
    The core planning contract reconciled with confirmed v1 supervised evaluation scope. Details capability contracts, multi-dimensional evidence states, and hard disqualification invariants.

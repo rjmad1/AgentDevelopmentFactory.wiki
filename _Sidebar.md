@@ -18,7 +18,8 @@
 ---
 
 #### 🔍 Walkthroughs & User Guides
-* **[End-User Operating Manual](End-User-Manual)**
+* **[Non-Technical User Guide (Start Here)](Non-Technical-User-Guide)**
+* **[End-User Operating Manual (Technical)](End-User-Manual)**
 * **[Paper Interaction Walkthrough](Paper-Interaction-Walkthrough)**
 
 ---
