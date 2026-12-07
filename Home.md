@@ -4,7 +4,9 @@ Welcome to the official documentation and architectural portal for the **Agent D
 
 The Agent Development Factory is a meta-product that transforms business-workflow briefs into inspectable, portable, and verifiable **Agent Build Packs**. It establishes a disciplined development lifecycle:
 
-$$\text{Brief} \longrightarrow \text{Structured Requirements} \longrightarrow \text{Inspectable Specification \& Manifest} \longrightarrow \text{Append-Only Evidence Ledger} \longrightarrow \text{Immutable Revisions}$$
+```math
+\text{Brief} \longrightarrow \text{Structured Requirements} \longrightarrow \text{Inspectable Specification \& Manifest} \longrightarrow \text{Append-Only Evidence Ledger} \longrightarrow \text{Immutable Revisions}
+```
 
 ---
 
