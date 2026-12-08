@@ -114,9 +114,13 @@ Rather than opening insecure firewall ports or configuring dynamic DNS, the fact
 
 ### 7.2 Open Ecosystem Access & Browser-Local BYOK Security
 1. **Open Ecosystem Access (Zero Login Friction):** Anyone with the public URL can immediately access the UI and create/verify agents without tokens or accounts.
-2. **Browser-Local BYOK (Bring Your Own Key):** Users can optionally plug in their own LLM keys (Gemini, Groq, OpenRouter, OpenAI, Anthropic) via the **🔑 AI Brain** modal (`POST /api/byok/verify`). Keys are stored strictly in each user's browser `localStorage`—never persisted on the shared server or echoed in logs.
-3. **Anti-DDoS Rate Limiting:** An in-memory sliding-window governor enforces a strict limit of 120 requests/minute per non-loopback peer IP to safeguard free resources from abusive traffic.
-4. **Enterprise Security Headers & Path Containment:** All responses include `X-Content-Type-Options: nosniff` and `X-Frame-Options: SAMEORIGIN`, and file APIs enforce `assertRealFsContainment()`.
+2. **Browser-Local BYOK (Bring Your Own Key):** Users can optionally plug in their own LLM keys (Gemini, Groq, OpenRouter, Mistral, Hugging Face, OpenAI, Anthropic) via the Step 1 self-service card or **🔑 AI Brain** modal (`POST /api/byok/verify` and live 10-token smoke test `POST /api/byok/test-prompt`). Keys are stored strictly in each user's browser `localStorage`—never persisted on the shared server or echoed in logs.
+3. **Production Security & Supply-Chain Hardening:**
+   - Set `ADF_ENV=production` and `ADF_HMAC_MASTER_KEY` for strict `ApprovalGate` enforcement (ephemeral fallback is blocked in production mode).
+   - Generate CycloneDX 1.5 SBOMs via `npm run sbom` (`reports/sbom.cdx.json`) and validate Hermes schemas via `npm run lint`.
+   - Worker daemon (`:8000`) exposes `POST /enqueue` in addition to `/healthz`, `/readyz`, and `/metrics`; Node telemetry persists traces to `store/traces.jsonl`.
+4. **Anti-DDoS Rate Limiting:** An in-memory sliding-window governor enforces a strict limit of 120 requests/minute per non-loopback peer IP to safeguard free resources from abusive traffic.
+5. **Enterprise Security Headers & Path Containment:** All responses include `X-Content-Type-Options: nosniff` and `X-Frame-Options: SAMEORIGIN`, and file APIs enforce `assertRealFsContainment()`.
 
 ### 7.3 One-Click Open Remote Launch
 * **Windows (PowerShell):**

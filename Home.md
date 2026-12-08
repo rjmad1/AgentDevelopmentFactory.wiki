@@ -111,4 +111,5 @@ flowchart TD
 ## 🌐 External Portals
 
 * **[Evergreen MkDocs Site](https://rjmad1.github.io/AgentDevelopmentFactory/)**: Published via GitHub Pages on every commit.
-* **[GitHub Actions CI/CD](https://github.com/rjmad1/AgentDevelopmentFactory/actions)**: Live matrix test runs, linting, evaluations, and doc deployments.
+* **[GitHub Actions CI/CD](https://github.com/rjmad1/AgentDevelopmentFactory/actions)**: Live matrix test runs, linting, CycloneDX SBOM generation (`npm run sbom`), `npm audit`, and doc deployments.
+* **Repository Governance & AI Maps**: See `REPO_MAP.md`, `SECURITY.md`, `CONTRIBUTING.md`, `catalog-info.yaml`, and `.github/CODEOWNERS` in the root repository.
