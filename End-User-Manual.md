@@ -142,13 +142,12 @@ In **View 4 (Review & Launch)**, the agent undergoes comprehensive automated qua
 2. **Adversarial Security & Red Teaming**:
    - Run the automated 16-probe red teaming suite against injection payloads, prompt leaks, and role bypasses.
    - Inspect individual probe verdicts and NIST control mappings.
-3. **Laya RLCD Quality Judge (`HEURISTIC_LOCAL`)**:
-   - Initializes strictly as **`NOT RUN`** before execution (no pre-filled passing scores).
-   - Executes multi-rubric evaluation with explicit `execution_mode` provenance (`HEURISTIC_LOCAL` vs `SIMULATED_FALLBACK`):
+3. **Laya RLCD LLM-as-a-Judge**:
+   - Executes multi-rubric evaluation:
      - **Hallucination & Grounding Rubric** (Threshold $\ge 0.90$)
      - **Instruction Adherence Rubric** (Threshold $\ge 0.90$)
      - **Security Boundary Rubric** (Threshold $1.00$ — Zero Tolerance)
-   - Evaluates composite calibrated score ($\ge 0.92$) and issues **PROMOTED** or **REJECTED_RETRY** verdict. Fail-closed release gates block promotion whenever any required eval or runtime check is **`NOT_RUN`**.
+   - Evaluates composite calibrated score ($\ge 0.92$) and issues **PROMOTED** or **REJECTED_RETRY** verdict.
 4. **Contextual HITL Approval**:
    - For T1+ agents, the cryptographic approval modal generates an anti-forgery HMAC token signed by the owner.
 
